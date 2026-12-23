@@ -1,0 +1,9 @@
+
+target/
+dbt_packages/
+logs/
+.env
+dbt_internal_packages/
+
+# GCP service-account keys
+*.json
